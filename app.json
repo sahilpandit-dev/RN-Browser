@@ -2,6 +2,7 @@
   "expo": {
     "name": "MyApp",
     "slug": "MyApp",
+    "scheme": "myapp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -32,6 +33,9 @@
         "projectId": "a3839dc2-331e-428b-bca1-b2466a707d64"
       }
     },
-    "owner": "sahilpandit"
+    "owner": "sahilpandit",
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
