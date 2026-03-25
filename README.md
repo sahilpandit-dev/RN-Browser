@@ -45,7 +45,6 @@ MyApp/
 │   │   └── service.ts          # Axios calls (fetchProducts, fetchCategories)
 │   ├── components/
 │   │   ├── ProductCard.tsx     # Horizontal row card with lazy-load fade-in image
-│   │   ├── UserCard.tsx        # Card component for reqres.in Users API
 │   │   ├── SearchBar.tsx       # Controlled search input with clear button
 │   │   └── FilterSortModal.tsx # Bottom sheet: sort radio + category chips
 │   ├── context/
